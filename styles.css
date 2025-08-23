@@ -1,0 +1,32 @@
+
+h3 {
+    color: rgb(40, 17, 156);
+    font-family: Arial, 'Courier New', Courier, monospace;
+    font-size: 24px;
+    font-weight: bold;
+    
+}
+
+p  {
+    font-family: Arial, 'Courier New', Courier, monospace;
+    color: rgb(40, 17, 156);
+    font-size: 20px;
+    font-weight: bold;
+}
+
+body {
+    background-color: white ;
+    text-align: center;
+    }
+
+div {
+    background-color: rgb(200, 82, 211);
+    margin: 20px;
+    padding: 20px;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    border-color: rgb(40, 17, 156);
+
+    width: 300px;
+}
+

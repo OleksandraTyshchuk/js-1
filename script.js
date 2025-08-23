@@ -1,6 +1,4 @@
 
-// Тобі потрібно зберігати ім’я та прізвище в змінній, придумай до 4-х імен змінних, що потрібні тобі для даної задачі. Також напиши до 5 неправильних імен (неправильні імена повинні бути закоментовані);
-
 let name = "John";
 let surname = "Doe";
 let firstName = "Jane";   
@@ -12,15 +10,34 @@ let full-name = "John Doe"; // неправильне ім'я
 let var = "value"; // неправильне ім'я
 */
 
-// Запитай ім’я користувача та виведи у відповідь “Привіт, *ім’я*”;
+let userName = prompt("Enter your name:");
+alert("Hello " + userName); 
 
-let userName = prompt("Введіть ваше ім'я:");
-alert("Привіт, " + userName); 
-
-// Запитай рік народження користувача, порахуй його/її вік і виведи результат. Поточний рік вкажи в коді як константу
-
-let birthYear = prompt("Введіть ваш рік народження:");
+let birthYear = prompt("Enter your year of birth:");
 const currentYear = 2025;
 let age = currentYear - birthYear;
-alert("Ваш вік: " + age);
+alert("Your age: " + age);
 
+let sideLength = prompt("Enter the length of the side of the square:");
+let perimeter = 4 * sideLength; 
+alert("Perimeter of the square: " + perimeter);
+
+let radius = prompt("Enter the radius of the circle:");
+const pi = 3.14159;
+let area = pi * radius * radius;
+alert("Circle area: " + area); 
+
+
+let distance = prompt("Enter the distance between two cities (in km):");
+let time = prompt("How many hours do you want to arrive?"); 
+let speed = distance / time;
+alert("You need to move at a speed of: " + speed + "km/h");
+
+//Реалізуй конвертор валют. Користувач вводить долари, програма переводить їх в євро. Курс валют зберігається в константі. doll
+
+let dollars = prompt("Enter the amount in dollars:");
+const dollar = 41.31;
+const euro = 47.93;
+const exchangeRate = dollar / euro;
+let euros = dollars * exchangeRate;
+alert(" euros = " + euros + " euro");
